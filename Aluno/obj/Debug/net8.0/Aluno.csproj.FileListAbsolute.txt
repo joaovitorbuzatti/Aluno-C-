@@ -1,0 +1,14 @@
+/home/jbuzatti/RiderProjects/Aluno/Aluno/bin/Debug/net8.0/Aluno
+/home/jbuzatti/RiderProjects/Aluno/Aluno/bin/Debug/net8.0/Aluno.deps.json
+/home/jbuzatti/RiderProjects/Aluno/Aluno/bin/Debug/net8.0/Aluno.runtimeconfig.json
+/home/jbuzatti/RiderProjects/Aluno/Aluno/bin/Debug/net8.0/Aluno.dll
+/home/jbuzatti/RiderProjects/Aluno/Aluno/bin/Debug/net8.0/Aluno.pdb
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.GeneratedMSBuildEditorConfig.editorconfig
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.AssemblyInfoInputs.cache
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.AssemblyInfo.cs
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.csproj.CoreCompileInputs.cache
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.dll
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/refint/Aluno.dll
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.pdb
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/Aluno.genruntimeconfig.cache
+/home/jbuzatti/RiderProjects/Aluno/Aluno/obj/Debug/net8.0/ref/Aluno.dll
